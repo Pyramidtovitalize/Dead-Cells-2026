@@ -1,7 +1,7 @@
 # Dead Cells
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Dead-Cells-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Dead-Cells-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 A roguelite action-platformer where you fight your way through a procedurally generated island, dying and returning stronger each run.
